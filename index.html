@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link
+  href="https://fonts.googleapis.com/css2?family=Badeen+Display&family=Figtree:ital,wght@0,300..900;1,300..900&family=Namdhinggo:wght@400;500;600;700;800&family=Story+Script&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+  rel="stylesheet">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="learn.css">
+ <link rel="shortcut icon" href="/images.jfif">
+ <title>Calorie calculator</title>
+</head>
+
+<body>
+ <main>
+  <header class="header">
+   <div class="span"><a href="index.html">Calorie calculator</a></div>
+   <ul>
+
+    <li>
+     <div class="signUp"><a href="valid.html">Sign In</a></div>
+    </li>
+    <li>
+     <div class="signIn"><a href="#">Sign Up</a></div>
+    </li>
+   </ul>
+  </header>
+
+  <div class="calc">
+   <input type="text" id="age" placeholder="Your Age" required>
+
+   <input type="number" id="weight" placeholder="Weight" required>
+   <input type="number" id="height" placeholder="Height" required>
+   <button class="male">male</button>
+   <button class="female">female</button>
+   <div class="result">
+    <span class="bmr"></span>
+    <!-- <span class="bmr">Basal Metabolic Rate (BMR)</span> -->
+   </div>
+   <div class="all">
+    <button class="little">Sedentary (little/no exercise):</button>
+    <button class="Lightly">Lightly Active (light exercise 1–3 days/week):</button>
+    <button class="Moderately">Moderately Active (moderate exercise 3–5 days/week):</button>
+    <button class="Very">Very Active (hard exercise 6–7 days/week):</button>
+   </div>
+  </div>
+ </main>
+ <script src="learn.js"></script>
+ <script src="sign.js"></script>
+</body>
+
+</html>

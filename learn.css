@@ -1,0 +1,364 @@
+.header {
+  background-color: #003366;
+  color: white;
+  padding: 0px;
+  margin: -8px;
+  font-size: 22px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  position: relative;
+  top: 20px;
+  left: 17px;
+}
+
+li {
+  list-style: none;
+}
+
+ul {
+  display: flex;
+  gap: 29px;
+  justify-content: end;
+  position: relative;
+  top: -47px;
+  left: -90px;
+}
+
+a:hover {
+  color: #ffa600ce;
+  transition: 0.3s ease-in-out;
+  font-size: 23px;
+}
+
+.calc {
+  display: inline-flex;
+  gap: 20px;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  top: 73px;
+  left: calc(9% / 2);
+  width: 30%;
+}
+
+input {
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background-color: #003366;
+  outline: none;
+  color: whitesmoke;
+  font-size: 20px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+}
+
+::placeholder {
+  color: whitesmoke;
+}
+
+.click:hover {
+  background-color: #003366;
+  color: #ffa600ce;
+  scale: 1.1;
+  transition: 0.3s ease-in-out;
+}
+
+@media (max-width: 320px) {
+  .signUp {
+    display: none;
+  }
+
+  .signIn {
+    display: none;
+  }
+
+  .calc {
+    display: inline-flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    top: 73px;
+    left: calc(9% / 2);
+    width: 82%;
+  }
+}
+
+@media (max-width: 375px) {
+  .signUp {
+    display: none;
+  }
+
+  .signIn {
+    display: none;
+  }
+
+  .calc {
+    display: inline-flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    top: 73px;
+    left: calc(9% / 2);
+    width: 82%;
+  }
+}
+
+@media (max-width: 425px) {
+  .signUp {
+    display: none;
+  }
+
+  .signIn {
+    display: none;
+  }
+
+  .calc {
+    display: inline-flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    top: 73px;
+    left: calc(9% / 2);
+    width: 82%;
+  }
+}
+
+@media (max-width: 768px) {
+  .signUp {
+    display: none;
+  }
+
+  .signIn {
+    display: none;
+  }
+
+  .calc {
+    display: inline-flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    top: 73px;
+    left: calc(9% / 2);
+    width: 82%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header {
+    background-color: #003366;
+    color: white;
+    padding: 0px;
+    margin: -8px;
+    font-size: 22px;
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+  }
+}
+
+.result {
+  height: 420px;
+  width: 470px;
+  position: relative;
+  left: 539px;
+  bottom: 366px;
+  border-radius: 13px;
+}
+
+.male {
+  background-color: #ffa600ce;
+  border: none;
+  padding: 12px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  left: 4px;
+  border-radius: 20px;
+  color: #003366;
+  font-size: 15px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+}
+
+.female {
+  background-color: #ffa600ce;
+  border: none;
+  padding: 12px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  left: 169px;
+  top: -62px;
+  border-radius: 20px;
+  color: #003366;
+  font-size: 15px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+}
+
+.bmr {
+  border: none;
+  padding: 10px;
+  width: 274px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  left: -53px;
+  bottom: -30px;
+  border-radius: 20px;
+  color: #003366;
+  font-size: 20px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+}
+
+.all {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  bottom: 65px;
+}
+
+.little {
+  background-color: #ffa600ce;
+  border: none;
+  padding: 10px;
+  width: 294px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  left: 488px;
+  bottom: 628px;
+  border-radius: 20px;
+  color: #003366;
+  font-size: 15px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+}
+
+.Lightly {
+  background-color: #ffa600ce;
+  border: none;
+  padding: 10px;
+  width: 294px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  left: 488px;
+  bottom: 628px;
+  border-radius: 20px;
+  color: #003366;
+  font-size: 15px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+}
+
+.Moderately {
+  background-color: #ffa600ce;
+  border: none;
+  padding: 10px;
+  width: 294px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  left: 488px;
+  bottom: 628px;
+  border-radius: 20px;
+  color: #003366;
+  font-size: 15px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+}
+
+.Very {
+  background-color: #ffa600ce;
+  border: none;
+  padding: 10px;
+  width: 294px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  left: 488px;
+  bottom: 628px;
+  border-radius: 20px;
+  color: #003366;
+  font-size: 15px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+}
+
+.inps {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  width: 501px;
+  align-items: center;
+  position: relative;
+  left: calc(60% / 2);
+  top: 161px;
+}
+
+.sub:hover {
+  width: 320px;
+  transition: 0.4s ease-in-out;
+}
+
+.sub {
+  background-color: #ffa600ce;
+  border: none;
+  padding: 12px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  left: 1px;
+  border-radius: 20px;
+  color: #003366;
+  font-size: 15px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  cursor: pointer;
+}
+
+/* From Uiverse.io by akshat-patel28 */
+.error {
+  width: 330px;
+  height: 80px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  padding: 10px 15px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 15px;
+  color: #7c0808;
+}
+
+*{
+  direction: ltr;
+}

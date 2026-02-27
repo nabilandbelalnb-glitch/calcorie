@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link
+  href="https://fonts.googleapis.com/css2?family=Badeen+Display&family=Figtree:ital,wght@0,300..900;1,300..900&family=Namdhinggo:wght@400;500;600;700;800&family=Story+Script&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+  rel="stylesheet">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="learn.css">
+ <link rel="shortcut icon" href="/images.jfif">
+ <title>Calorie calculator - sign in</title>
+</head>
+
+<body>
+ <main>
+  <header class="header">
+   <div class="span"><a href="index.html">Calorie calculator</a></div>
+   <ul>
+    <li>
+     <div class="signIn"><a href="#">Sign Up</a></div>
+    </li>
+   </ul>
+  </header>
+  <div class="inps">
+   <input type="text" id="name" placeholder="Your Name" required>
+   <input type="email" id="email" placeholder="Email" required>
+   <input type="password" id="pass1" placeholder="Password" required>
+   <button class="sub" onclick="sendMail()">Sign In</button>
+   <div class="error"></div>
+   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+   <script type="text/javascript">
+    emailjs.init('NlPiY_sl1OEeeBwYo')
+   </script>
+  </div>
+ </main>
+ <script src="sign.js"></script>
+
+
+</body>
